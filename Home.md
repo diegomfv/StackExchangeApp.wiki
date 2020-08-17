@@ -1,4 +1,4 @@
-# StackExchangeApp
+# StackExchangeApp Wiki
 
 Welcome to the StackExchangeApp wiki.
 
