@@ -1,0 +1,1 @@
+The app currently allows to search for users by username.
